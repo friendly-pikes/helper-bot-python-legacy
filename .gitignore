@@ -1,0 +1,14 @@
+# VSCode ignore
+.vscode/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+
+# dotenv
+.env
+
+# Private things. Release as needed to staff or whoever
+_private
+
+# Other
+logs/*.log
